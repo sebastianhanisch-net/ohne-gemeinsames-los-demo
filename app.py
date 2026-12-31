@@ -188,15 +188,15 @@ so dass der schlechteste Fall so gut wie möglich ist.
 **Programm.** $\max_{p, q, v} v$ unter $v \le f_b(p, q)$ für alle $b$, mit $f_b(p, q) = c_{0b} + c_{1b}\,p + c_{2b}\,q + c_{3b}\,pq$. Im Beispiel ist $f_1 = pq$ und $f_2 = (1-p)(1-q)$.
 Durch das Produkt $pq$ ist es nicht konvex.
 
-**Höchster Wert (exakt).** Das Höchste liegt an einer Ecke, an einem Randschnitt zweier $f_b$ oder an einem inneren Punkt, an dem zwei oder drei $f_b$ gleich sind. Alle solchen Punkte werden
-aufgezählt und ausgewertet; ein Löser ist nicht nötig.
+**Höchster Wert (exakt).** Das Höchste liegt an einer Ecke, an einem Randschnitt zweier $f_b$ oder an einem inneren Punkt, an dem drei $f_b$ gleich sind oder an dem zwei gleich sind und ihre
+Steigungen parallel liegen. Diese Punkte werden aufgezählt und ausgewertet; ein Löser ist nicht nötig.
 
 **Nachbessern.** Bei festem $q$ ist jedes $f_b$ in $p$ eine Gerade: Die beste Antwort ist das Höchste der unteren Hülle. Gibt es mehrere beste Anteile, gilt der dem alten nächste.
 
 **Beide zugleich.** Schritt $t$: $(p, q) \leftarrow (p, q) + \tfrac{\eta}{\sqrt{t+1}} \cdot \tfrac12\, g$, auf $[0,1]^2$ begrenzt, mit $\eta = 0{,}5$. Ist genau eine $f_b$ die kleinste, ist $g$ ihre Steigung;
 sind zwei auf $10^{-12}$ gleich, ist $g$ der kürzeste Vektor auf der Strecke zwischen beiden Steigungen. Damit hängt der Weg nicht an der Nummer der Wache. Neben dem Grat kann dagegen schon die letzte Nachkommastelle den Zickzack verschieben; vom Haltepunkt aus läuft der Weg gerade.
 
-**Haltepunkt ist kein Gleichgewicht.** Am Punkt $(p, q) = (0{,}1;\ 0{,}9)$ müsste der Gegner, damit Wache 1 nichts gewinnen kann, Tür 1 mit $0{,}1$ nehmen, für Wache 2 aber mit $0{,}9$. Beides
+**Ein Haltepunkt muss kein Gleichgewicht sein.** Am Punkt $(p, q) = (0{,}1;\ 0{,}9)$ müsste der Gegner, damit Wache 1 nichts gewinnen kann, Tür 1 mit $0{,}1$ nehmen, für Wache 2 aber mit $0{,}9$. Beides
 zugleich geht nicht. B. von Stengel und D. Koller (1997) zeigen: Ein Plan, den keine Wache allein verbessern kann, muss nicht Teil eines Gleichgewichts sein. Dort heißt das Team ohne Los
 ein Spieler mit Gedächtnislücke.
 

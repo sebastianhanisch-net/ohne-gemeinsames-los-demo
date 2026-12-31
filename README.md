@@ -25,7 +25,7 @@ immer kleiner werden.
 
 ## Methodik
 
-- **Höchster Wert:** Alle Stellen, an denen das Höchste liegen kann (Ecken, Randschnitte, Punkte mit zwei oder drei gleich schlechten Gegnerzügen), werden aufgezählt; kein Löser. Geprüft gegen ein Raster und
+- **Höchster Wert:** Alle Stellen, an denen das Höchste liegen kann (Ecken, Randschnitte, innere Punkte mit drei gleich schlechten Gegnerzügen oder mit zwei, deren Steigungen parallel liegen), werden aufgezählt; kein Löser. Geprüft gegen ein Raster und
   gegen ein Schrankenverfahren (`tests/test_oracle_ohne_gemeinsames_los.py`).
 - **Nachbessern:** abwechselnd, beide Reihenfolgen; nur bei echter Verbesserung (Schwelle 10⁻¹²), dann der dem alten nächste beste Anteil.
 - **Beide zugleich:** Schritt t mit Länge 0,5/√(t+1) mal Richtung/2, höchstens 2000 Schritte. Sind beide Türen gleich schlecht, gilt die Richtung, die beide verbessert.
